@@ -6,3 +6,7 @@
 	path = common
 	url = ../simple-port-common
 	branch = main
+[submodule "imaging"]
+	path = imaging
+	url = git@github.com:cpp-port/port-imaging
+	branch = main
